@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Expense Manager</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Expense Manager</h2>
+
+    <input type="text" id="title" placeholder="Expense Name">
+    <input type="number" id="amount" placeholder="Amount">
+
+    <button onclick="addExpense()">Add Expense</button>
+
+    <ul id="expenseList"></ul>
+
+    <div class="total">
+        Total: Rs <span id="totalAmount">0</span>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
